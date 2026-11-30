@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Kauçuk ekstrüder -->
+  <symbol id="ekstruder" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M10 10h14l-4 12h-6z"/>
+    <rect x="8" y="22" width="40" height="14"/>
+    <path d="M14 26l4 6 4-6 4 6 4-6 4 6 4-6 4 6"/>
+    <path d="M48 24h8v10h-8"/><path d="M56 29h4"/>
+    <path d="M6 48h52"/><path d="M12 36v12M44 36v12"/><path d="M6 58h52"/><path d="M12 48v10M44 48v10"/>
+  </symbol>
+  <!-- Silikon ekstrüder: hortum çıkışlı -->
+  <symbol id="silikon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M8 12h12l-3 10h-6z"/>
+    <rect x="6" y="22" width="32" height="12"/>
+    <path d="M10 25h4M18 25h4M26 25h4M10 31h4M18 31h4M26 31h4"/>
+    <rect x="38" y="20" width="8" height="16"/>
+    <circle cx="54" cy="28" r="7"/><circle cx="54" cy="28" r="3"/>
+    <path d="M46 28h1"/>
+    <path d="M4 46h40"/><path d="M10 34v12M34 34v12"/><path d="M4 56h40"/><path d="M10 46v10M34 46v10"/>
+  </symbol>
+  <!-- T-kafa ve düz kafa -->
+  <symbol id="kafa" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <rect x="22" y="6" width="20" height="30"/>
+    <path d="M32 36v4"/>
+    <rect x="8" y="40" width="48" height="14"/>
+    <path d="M2 47h6M56 47h6"/>
+    <circle cx="32" cy="47" r="3"/>
+    <path d="M27 14h10M27 20h10M27 26h10"/>
+  </symbol>
+  <!-- Vida ve kovan -->
+  <symbol id="vida" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <rect x="4" y="18" width="56" height="28"/>
+    <path d="M8 32h48"/>
+    <path d="M12 24l6 16M20 24l6 16M28 24l6 16M36 24l6 16M44 24l6 16"/>
+    <path d="M4 18v-6h8v6M52 18v-6h8v6"/>
+  </symbol>
+  <!-- Otomatik kesme -->
+  <symbol id="kesme" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <rect x="18" y="6" width="28" height="16"/>
+    <path d="M32 22v8"/><path d="M26 30h12l-6 8z"/>
+    <path d="M2 42h26M36 42h12M52 42h10" stroke-width="4"/>
+    <circle cx="10" cy="52" r="4"/><circle cx="32" cy="52" r="4"/><circle cx="54" cy="52" r="4"/>
+    <path d="M4 58h56"/>
+  </symbol>
+  <!-- Pişirme fırını -->
+  <symbol id="firin" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <rect x="8" y="14" width="48" height="30"/>
+    <path d="M2 34h60" stroke-width="3"/>
+    <path d="M18 20c2 2-2 4 0 6M28 20c2 2-2 4 0 6M38 20c2 2-2 4 0 6M48 20c2 2-2 4 0 6"/>
+    <path d="M12 44v14M52 44v14M6 58h52"/>
+  </symbol>
+  <!-- Servis -->
+  <symbol id="servis" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M40 8a12 12 0 0 0-10 17L8 47l9 9 22-22a12 12 0 0 0 17-10l-7 7-8-1-1-8z"/>
+  </symbol>
+  <!-- Yedek parça -->
+  <symbol id="parca" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M32 6l22 12v28L32 58 10 46V18z"/><path d="M10 18l22 12 22-12M32 30v28"/>
+  </symbol>
+  <!-- Kurulum / eğitim -->
+  <symbol id="kurulum" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <rect x="8" y="10" width="48" height="32"/><path d="M24 52h16M32 42v10"/><path d="M18 32l8-8 6 6 12-12"/>
+  </symbol>
+  <!-- Revizyon -->
+  <symbol id="revizyon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M52 22A22 22 0 0 0 12 26"/><path d="M12 42a22 22 0 0 0 40-4"/>
+    <path d="M52 10v12H40M12 54V42h12"/>
+  </symbol>
+</svg>

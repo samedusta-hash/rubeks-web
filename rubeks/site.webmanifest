@@ -1,0 +1,21 @@
+{
+ "name": "Rubeks Kauçuk Makina Sanayi",
+ "short_name": "Rubeks",
+ "lang": "tr",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#E4E8EB",
+ "theme_color": "#E4E8EB",
+ "icons": [
+  {
+   "src": "/img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
