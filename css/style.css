@@ -292,7 +292,7 @@ figure { margin: 0; }
 .alt a { color: #E4E8EB; text-decoration: none; }
 .alt a:hover { text-decoration: underline; }
 .alt-izgara { display: grid; gap: 36px; }
-@media (min-width: 900px) { .alt-izgara { grid-template-columns: 4fr 2fr 3fr; gap: 64px; } }
+@media (min-width: 900px) { .alt-izgara { grid-template-columns: 4fr 3fr 2fr 3fr; gap: 48px; } }
 .alt-logo img { height: 26px; width: auto; margin-bottom: 18px; }
 .alt h2 { font-size: 15px; color: #fff; font-variation-settings: "wdth" 110; margin-bottom: 14px; }
 .alt ul { list-style: none; margin: 0; padding: 0; }
@@ -310,3 +310,9 @@ figure { margin: 0; }
 
 /* ---------- 404 ---------- */
 .yok { min-height: 60vh; display: grid; align-content: center; }
+
+/* ---------- Ürün detay sayfası ---------- */
+h2.kucuk { font-size: 19px; margin: 24px 0 4px; }
+.tum { margin: 24px 0 0; font-weight: 600; }
+.bolum--ust0 { padding-top: clamp(32px, 5vw, 56px); }
+.urun > div > p:first-child { margin-top: 0; }
