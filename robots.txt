@@ -2,5 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /tesekkurler.html
 Disallow: /en/thank-you.html
+Disallow: /ru/spasibo.html
+Disallow: /ar/shukran.html
 
 Sitemap: https://www.rubeksmakina.com/sitemap.xml

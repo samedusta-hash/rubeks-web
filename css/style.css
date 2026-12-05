@@ -102,7 +102,7 @@ p { margin: 0 0 1em; max-width: 68ch; }
 }
 .menu ul a:hover, .menu a[aria-current="page"] { border-bottom-color: var(--sinyal); }
 .menu .dugme { padding: 11px 18px; font-size: 15px; border-bottom-width: 2px; }
-.dil { font-weight: 600; font-size: 14px; text-decoration: none; border: 1px solid var(--siyah) !important; padding: 5px 8px !important; line-height: 1; }
+.dil-eski { font-weight: 600; font-size: 14px; text-decoration: none; border: 1px solid var(--siyah) !important; padding: 5px 8px !important; line-height: 1; }
 .dil:hover { background: var(--siyah); color: #fff; }
 .menu-ac { display: none; background: none; border: 0; padding: 8px; cursor: pointer; }
 .menu-ac span { display: block; width: 24px; height: 2px; background: var(--siyah); margin: 5px 0; }
@@ -316,3 +316,26 @@ h2.kucuk { font-size: 19px; margin: 24px 0 4px; }
 .tum { margin: 24px 0 0; font-weight: 600; }
 .bolum--ust0 { padding-top: clamp(32px, 5vw, 56px); }
 .urun > div > p:first-child { margin-top: 0; }
+
+/* ---------- Dil seçici ---------- */
+.diller { display: flex; gap: 2px; }
+.diller a { font-size: 13px; font-weight: 600; text-decoration: none; padding: 5px 7px !important; border: 1px solid transparent !important; color: #5B646C; line-height: 1; }
+.diller a:hover { color: var(--siyah); border-color: var(--cizgi) !important; }
+.diller a[aria-current="page"] { color: var(--siyah); border-color: var(--siyah) !important; }
+@media (max-width: 860px) { .diller { margin-top: 18px; } .diller a { padding: 10px 12px !important; font-size: 15px; } }
+.sureler { margin-top: clamp(40px, 6vw, 64px); }
+
+/* ---------- Sağdan sola (Arapça) ---------- */
+[dir="rtl"] .makine .etiketler { padding-left: 0; }
+@media (min-width: 900px) {
+  [dir="rtl"] .makine .etiketler { border-left: 0; border-right: 3px solid var(--sinyal); padding-right: 20px; }
+}
+[dir="rtl"] .surec li { padding: 24px 64px 24px 0; }
+[dir="rtl"] .surec li::before { left: auto; right: 0; }
+@media (min-width: 1000px) { [dir="rtl"] .surec li { padding: 72px 0 0; } }
+[dir="rtl"] .sss summary { padding: 20px 0 20px 40px; }
+[dir="rtl"] .sss summary::after { right: auto; left: 4px; }
+[dir="rtl"] .wa { right: auto; left: 20px; }
+[dir="rtl"] .liste { padding-left: 0; padding-right: 20px; }
+[dir="rtl"] .atla { left: auto; right: 12px; }
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3 { letter-spacing: 0; }
