@@ -352,7 +352,7 @@ h2.kucuk { font-size: 19px; margin: 24px 0 4px; }
 [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3 { letter-spacing: 0; }
 
 /* RU/AR fotoğraf şeridi */
-.foto-serit { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin: 40px 0 8px; }
+.foto-serit { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 40px 0 8px; }
 .foto-serit figure { margin: 0; }
 .foto-serit img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #EEF0F2; border: 1px solid var(--cizgi); }
 .foto-serit figcaption { font-size: 14px; color: var(--metin); margin-top: 8px; }
