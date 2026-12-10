@@ -48,6 +48,12 @@
     <path d="M18 20c2 2-2 4 0 6M28 20c2 2-2 4 0 6M38 20c2 2-2 4 0 6M48 20c2 2-2 4 0 6"/>
     <path d="M12 44v14M52 44v14M6 58h52"/>
   </symbol>
+  <symbol id="sogutma" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M6 16h52v18H6z"/>
+    <path d="M10 26c4-3 8 3 12 0s8 3 12 0 8 3 12 0 8 3 8 0"/>
+    <path d="M10 10h44M16 10v6M32 10v6M48 10v6"/>
+    <path d="M10 34v22M54 34v22M10 50h44"/>
+  </symbol>
   <!-- Servis -->
   <symbol id="servis" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
     <path d="M40 8a12 12 0 0 0-10 17L8 47l9 9 22-22a12 12 0 0 0 17-10l-7 7-8-1-1-8z"/>
