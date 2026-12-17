@@ -361,3 +361,6 @@ h2.kucuk { font-size: 19px; margin: 24px 0 4px; }
 .foto-serit figcaption { font-size: 14px; color: var(--metin); margin-top: 8px; }
 @media (max-width: 980px) { .foto-serit { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .foto-serit { grid-template-columns: minmax(0, 1fr); } }
+
+.katalog-link { margin: 18px 0 0; font-weight: 600; }
+.katalog-link a { color: inherit; text-underline-offset: 3px; }
