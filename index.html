@@ -40,7 +40,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
 <link rel="stylesheet" href="css/style.css">
 <!-- Google Search Console doğrulama etiketi (gerekirse): <meta name="google-site-verification" content="..."> -->
-<link rel="stylesheet" href="css/hat3d.css">
+<link rel="stylesheet" href="css/vitrin.css">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@type": [
@@ -198,38 +198,20 @@
   </div>
 </section>
 
-<section class="hat-bant" aria-labelledby="hat-baslik">
-  <div class="hat-izgara">
-    <div class="hat-baslik">
-      <p class="hat-ust">Komple hat, tek üreticiden</p>
-      <h2 id="hat-baslik">Kauçuk ve silikon ekstrüzyon hattı</h2>
-      <p class="hat-giris">Hattın her makinesini kendi fabrikamızda üretiyoruz. Hattı sürükleyerek çevirin, bir makineye dokunarak yakından inceleyin.</p>
+<section class="vt" id="vitrin" data-kok="img/vitrin/" aria-labelledby="vt-baslik">
+  <div class="vt-ic">
+    <div class="vt-sahne yuk"><canvas tabindex="0" role="img" aria-label="Seçili makinenin 3 boyutlu görünümü. Ok tuşlarıyla veya sürükleyerek çevirin."></canvas></div>
+    <div class="vt-ust">
+      <h2 id="vt-baslik">Hattınızın makinelerini yakından inceleyin</h2>
+      <div class="vt-bilgi" aria-live="polite"><p class="vt-no">1 / 5</p><h3 class="vt-ad">Kauçuk ekstrüder</h3><p class="vt-metin">Hattın başlangıcı. Vida-kovan, redüktör ve tahrik ürününüze ve istediğiniz kapasiteye göre seçilir; kovan sıcaklığı bölge bölge kontrol edilir.</p></div>
+      <div class="vt-dugmeler"><a class="vt-link" href="kaucuk-ekstruder-hatti.html">Makineyi inceleyin</a><button type="button" class="vt-cal" aria-pressed="false"><i aria-hidden="true"></i><b><span>Çalıştırın</span><span>Durdurun</span></b></button></div>
     </div>
-    <div class="hat-detay">
-      <ol class="hat-liste">
-        <li><button type="button" data-makine="0"><i>1</i>Kauçuk ekstrüder</button></li>
-        <li><button type="button" data-makine="1"><i>2</i>T-kafa ve düz kafa</button></li>
-        <li><button type="button" data-makine="2"><i>3</i>Pişirme fırını</button></li>
-        <li><button type="button" data-makine="3"><i>4</i>Soğutma havuzu</button></li>
-        <li><button type="button" data-makine="4"><i>5</i>Otomatik kesme makinesi</button></li>
-      </ol>
-      <button type="button" class="hat-tur" id="tur">Hattı gezin</button>
-    </div>
-    <div class="hat-sahne">
-      <div class="hat3d" id="hat3d" data-kok="img/hat/" role="group" aria-label="Kauçuk ekstrüzyon hattı, 3 boyutlu görünüm. Sürükleyerek çevirin, makinelere dokunun.">
-        <div id="pinler"></div>
-      </div>
-    </div>
-    <aside class="kart" id="kart" aria-live="polite">
-      <div class="no" id="k-no"></div>
-      <h3 id="k-ad"></h3>
-      <p id="k-metin"></p>
-      <a class="dugme" id="k-link" href="#">Makineyi inceleyin</a>
-      <div class="gezin"><button type="button" id="onceki" aria-label="Önceki makine">‹</button><button type="button" id="kapat">Tüm hat</button><button type="button" id="sonraki" aria-label="Sonraki makine">›</button></div>
-    </aside>
+    <p class="vt-ipucu">Çevirmek için sürükleyin</p>
+    <nav class="vt-serit" aria-label="Makineler"><ol><li><button type="button" aria-pressed="true"><img src="img/vitrin/k-ekstruder.webp" alt="" width="240" height="176" loading="lazy">Kauçuk ekstrüder</button></li><li><button type="button" aria-pressed="false"><img src="img/vitrin/k-kafa.webp" alt="" width="240" height="176" loading="lazy">T-kafa ve düz kafa</button></li><li><button type="button" aria-pressed="false"><img src="img/vitrin/k-firin.webp" alt="" width="240" height="176" loading="lazy">Pişirme fırını</button></li><li><button type="button" aria-pressed="false"><img src="img/vitrin/k-havuz.webp" alt="" width="240" height="176" loading="lazy">Soğutma havuzu</button></li><li><button type="button" aria-pressed="false"><img src="img/vitrin/k-kesme.webp" alt="" width="240" height="176" loading="lazy">Otomatik kesme makinesi</button></li></ol></nav>
   </div>
-  <script type="application/json" id="hat-veri">{"yazi": {"gez": "Hattı gezin", "dur": "Turu durdurun", "ipucu": "Çevirmek için sürükleyin", "incele": "yakından inceleyin"}, "makineler": [{"id": "ekstruder", "ad": "Kauçuk ekstrüder", "metin": "Hattın başlangıcı. Vida-kovan, redüktör ve tahrik ürününüze ve istediğiniz kapasiteye göre seçilir; kovan sıcaklığı bölge bölge kontrol edilir.", "link": "kaucuk-ekstruder-hatti.html"}, {"id": "kafa", "ad": "T-kafa ve düz kafa", "metin": "Ekstrüderden gelen hamura profilinizin şeklini verir. Hortum ve kablo için T-kafa, profil için düz kafa üretiyoruz.", "link": "t-kafa-duz-kafa.html"}, {"id": "firin", "ad": "Pişirme fırını", "metin": "Profili hat üzerinde sürekli pişirir. Fırın boyu ve ısıtma bölgeleri hat hızınıza göre projelendirilir; kapaklar bakım için kolayca açılır.", "link": "pisirme-firini.html"}, {"id": "sogutma", "ad": "Soğutma havuzu", "metin": "Fırından çıkan ürünü suyla soğutur. Paslanmaz tekne, pompa ve sirkülasyon tesisatıyla gelir; hattan bağımsız olarak tek başına da satılır.", "link": "sogutma-havuzu.html"}, {"id": "kesme", "ad": "Otomatik kesme makinesi", "metin": "Soğuyan profili ayarladığınız boyda keser. Kesim boyu ve adet, kontrol panelinden girilir.", "link": "otomatik-kesme-makinesi.html"}]}</script>
-  <script src="js/hat-seq.js" defer></script>
+  <script type="application/json" class="vt-veri">{"makineler": [{"id": "ekstruder", "ad": "Kauçuk ekstrüder", "metin": "Hattın başlangıcı. Vida-kovan, redüktör ve tahrik ürününüze ve istediğiniz kapasiteye göre seçilir; kovan sıcaklığı bölge bölge kontrol edilir.", "link": "kaucuk-ekstruder-hatti.html"}, {"id": "kafa", "ad": "T-kafa ve düz kafa", "metin": "Ekstrüderden gelen hamura profilinizin şeklini verir. Hortum ve kablo için T-kafa, profil için düz kafa üretiyoruz.", "link": "t-kafa-duz-kafa.html"}, {"id": "firin", "ad": "Pişirme fırını", "metin": "Profili hat üzerinde sürekli pişirir. Fırın boyu ve ısıtma bölgeleri hat hızınıza göre projelendirilir; kapaklar bakım için kolayca açılır.", "link": "pisirme-firini.html"}, {"id": "havuz", "ad": "Soğutma havuzu", "metin": "Fırından çıkan ürünü suyla soğutur. Paslanmaz tekne, pompa ve sirkülasyon tesisatıyla gelir; hattan bağımsız olarak tek başına da satılır.", "link": "sogutma-havuzu.html"}, {"id": "kesme", "ad": "Otomatik kesme makinesi", "metin": "Soğuyan profili ayarladığınız boyda keser. Kesim boyu ve adet, kontrol panelinden girilir.", "link": "otomatik-kesme-makinesi.html"}]}</script>
+  <script type="importmap">{"imports":{"three":"./js/vitrin/three/three.module.min.js"}}</script>
+  <script type="module" src="js/vitrin/vitrin.js"></script>
 </section>
 
 <section class="bolum bolum--kagit" aria-labelledby="makineler-baslik">
