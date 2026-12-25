@@ -198,6 +198,20 @@
     <lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.rubeksmakina.com/makine-imalati.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.rubeksmakina.com/makine-imalati.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rubeksmakina.com/en/machine-manufacturing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rubeksmakina.com/makine-imalati.html"/>
+    <lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rubeksmakina.com/en/machine-manufacturing.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.rubeksmakina.com/makine-imalati.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rubeksmakina.com/en/machine-manufacturing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rubeksmakina.com/makine-imalati.html"/>
+    <lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.rubeksmakina.com/ru/</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.rubeksmakina.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.rubeksmakina.com/en/"/>
