@@ -40,6 +40,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
 <link rel="stylesheet" href="../css/style.css">
 <!-- Google Search Console doğrulama etiketi (gerekirse): <meta name="google-site-verification" content="..."> -->
+<link rel="stylesheet" href="../css/hat3d.css">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@type": [
@@ -195,6 +196,40 @@
     <p class="katalog-link"><a href="../katalog/Rubeks-Katalog-EN.pdf" download>Download our catalogue (PDF)</a></p>
    </div>
   </div>
+</section>
+
+<section class="hat-bant" aria-labelledby="hat-baslik">
+  <div class="hat-izgara">
+    <div class="hat-baslik">
+      <p class="hat-ust">The complete line from one manufacturer</p>
+      <h2 id="hat-baslik">Rubber and silicone extrusion line</h2>
+      <p class="hat-giris">We build every machine in the line in our own factory. Drag to turn the line, tap a machine to see it up close.</p>
+    </div>
+    <div class="hat-detay">
+      <ol class="hat-liste">
+        <li><button type="button" data-makine="0"><i>1</i>Rubber extruder</button></li>
+        <li><button type="button" data-makine="1"><i>2</i>Crosshead and straight head</button></li>
+        <li><button type="button" data-makine="2"><i>3</i>Curing oven</button></li>
+        <li><button type="button" data-makine="3"><i>4</i>Cooling tank</button></li>
+        <li><button type="button" data-makine="4"><i>5</i>Automatic cutting machine</button></li>
+      </ol>
+      <button type="button" class="hat-tur" id="tur">Tour the line</button>
+    </div>
+    <div class="hat-sahne">
+      <div class="hat3d" id="hat3d" data-kok="../img/hat/" role="group" aria-label="Rubber extrusion line, 3D view. Drag to turn it, tap the machines.">
+        <div id="pinler"></div>
+      </div>
+    </div>
+    <aside class="kart" id="kart" aria-live="polite">
+      <div class="no" id="k-no"></div>
+      <h3 id="k-ad"></h3>
+      <p id="k-metin"></p>
+      <a class="dugme" id="k-link" href="#">View this machine</a>
+      <div class="gezin"><button type="button" id="onceki" aria-label="Previous machine">‹</button><button type="button" id="kapat">Whole line</button><button type="button" id="sonraki" aria-label="Next machine">›</button></div>
+    </aside>
+  </div>
+  <script type="application/json" id="hat-veri">{"yazi": {"gez": "Tour the line", "dur": "Stop the tour", "ipucu": "Drag to turn", "incele": "view up close"}, "makineler": [{"id": "ekstruder", "ad": "Rubber extruder", "metin": "The start of the line. Screw, barrel, gearbox and drive are chosen for your product and the capacity you need; barrel temperature is controlled zone by zone.", "link": "rubber-extruder-line.html"}, {"id": "kafa", "ad": "Crosshead and straight head", "metin": "Gives the compound the shape of your profile. We build crossheads for hose and cable, and straight heads for profiles.", "link": "t-head-straight-head.html"}, {"id": "firin", "ad": "Curing oven", "metin": "Cures the profile continuously on the line. Oven length and heating zones are designed for your line speed; the covers open easily for maintenance.", "link": "curing-oven.html"}, {"id": "sogutma", "ad": "Cooling tank", "metin": "Cools the product with water as it leaves the oven. Comes with a stainless steel tank, pump and circulation piping; also sold separately.", "link": "cooling-tank.html"}, {"id": "kesme", "ad": "Automatic cutting machine", "metin": "Cuts the cooled profile to the length you set. Cutting length and quantity are entered on the control panel.", "link": "automatic-cutting-machine.html"}]}</script>
+  <script src="../js/hat-seq.js" defer></script>
 </section>
 
 <section class="bolum bolum--kagit" aria-labelledby="makineler-baslik">

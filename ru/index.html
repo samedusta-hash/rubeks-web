@@ -29,6 +29,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/hat3d.css">
 <style>:root{--font:'IBM Plex Sans', system-ui, sans-serif}</style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -158,6 +159,40 @@
     <p class="katalog-link"><a href="../katalog/Rubeks-Katalog-RU.pdf" download>Скачать каталог (PDF)</a></p>
    </div>
   </div>
+</section>
+
+<section class="hat-bant" aria-labelledby="hat-baslik">
+  <div class="hat-izgara">
+    <div class="hat-baslik">
+      <p class="hat-ust">Вся линия от одного производителя</p>
+      <h2 id="hat-baslik">Линия экструзии резины и силикона</h2>
+      <p class="hat-giris">Все машины линии мы изготавливаем сами. Поворачивайте линию движением пальца или мыши, нажмите на машину, чтобы рассмотреть её ближе.</p>
+    </div>
+    <div class="hat-detay">
+      <ol class="hat-liste">
+        <li><button type="button" data-makine="0"><i>1</i>Экструдер для резины</button></li>
+        <li><button type="button" data-makine="1"><i>2</i>T-образная и прямая головка</button></li>
+        <li><button type="button" data-makine="2"><i>3</i>Печь вулканизации</button></li>
+        <li><button type="button" data-makine="3"><i>4</i>Ванна охлаждения</button></li>
+        <li><button type="button" data-makine="4"><i>5</i>Автоматическое отрезное устройство</button></li>
+      </ol>
+      <button type="button" class="hat-tur" id="tur">Показать линию</button>
+    </div>
+    <div class="hat-sahne">
+      <div class="hat3d" id="hat3d" data-kok="../img/hat/" role="group" aria-label="Линия экструзии резины, 3D-вид. Потяните, чтобы повернуть, нажмите на машину.">
+        <div id="pinler"></div>
+      </div>
+    </div>
+    <aside class="kart" id="kart" aria-live="polite">
+      <div class="no" id="k-no"></div>
+      <h3 id="k-ad"></h3>
+      <p id="k-metin"></p>
+      <a class="dugme" id="k-link" href="#">Запросить предложение</a>
+      <div class="gezin"><button type="button" id="onceki" aria-label="Предыдущая машина">‹</button><button type="button" id="kapat">Вся линия</button><button type="button" id="sonraki" aria-label="Следующая машина">›</button></div>
+    </aside>
+  </div>
+  <script type="application/json" id="hat-veri">{"yazi": {"gez": "Показать линию", "dur": "Остановить показ", "ipucu": "Потяните, чтобы повернуть", "incele": "рассмотреть ближе"}, "makineler": [{"id": "ekstruder", "ad": "Экструдер для резины", "metin": "Начало линии. Шнек, цилиндр, редуктор и привод подбираются под ваш продукт и нужную производительность; температура цилиндра регулируется по зонам.", "link": "#kontakty"}, {"id": "kafa", "ad": "T-образная и прямая головка", "metin": "Придаёт смеси форму вашего профиля. Для шлангов и кабеля делаем T-образные головки, для профилей прямые.", "link": "#kontakty"}, {"id": "firin", "ad": "Печь вулканизации", "metin": "Непрерывно вулканизует профиль на линии. Длина печи и зоны нагрева рассчитываются под скорость вашей линии; крышки легко открываются для обслуживания.", "link": "#kontakty"}, {"id": "sogutma", "ad": "Ванна охлаждения", "metin": "Охлаждает водой продукт после печи. Поставляется с ванной из нержавеющей стали, насосом и циркуляционной системой; продаётся и отдельно.", "link": "#kontakty"}, {"id": "kesme", "ad": "Автоматическое отрезное устройство", "metin": "Режет охлаждённый профиль на заданную длину. Длина и количество задаются на панели управления.", "link": "#kontakty"}]}</script>
+  <script src="../js/hat-seq.js" defer></script>
 </section>
 
 <section class="bolum bolum--kagit" id="oborudovanie" aria-labelledby="mak-h">

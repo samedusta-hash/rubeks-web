@@ -29,6 +29,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
 <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/hat3d.css">
 <style>:root{--font:'Archivo', system-ui, sans-serif}</style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -158,6 +159,40 @@
     <p class="katalog-link"><a href="../katalog/Rubeks-Katalog-FR.pdf" download>Télécharger le catalogue (PDF)</a></p>
    </div>
   </div>
+</section>
+
+<section class="hat-bant" aria-labelledby="hat-baslik">
+  <div class="hat-izgara">
+    <div class="hat-baslik">
+      <p class="hat-ust">La ligne complète, un seul fabricant</p>
+      <h2 id="hat-baslik">Ligne d’extrusion caoutchouc et silicone</h2>
+      <p class="hat-giris">Nous fabriquons chaque machine de la ligne dans notre usine. Faites glisser pour tourner la ligne, touchez une machine pour la voir de près.</p>
+    </div>
+    <div class="hat-detay">
+      <ol class="hat-liste">
+        <li><button type="button" data-makine="0"><i>1</i>Extrudeuse caoutchouc</button></li>
+        <li><button type="button" data-makine="1"><i>2</i>Tête d’équerre et tête droite</button></li>
+        <li><button type="button" data-makine="2"><i>3</i>Four de vulcanisation</button></li>
+        <li><button type="button" data-makine="3"><i>4</i>Bac de refroidissement</button></li>
+        <li><button type="button" data-makine="4"><i>5</i>Machine de coupe automatique</button></li>
+      </ol>
+      <button type="button" class="hat-tur" id="tur">Parcourir la ligne</button>
+    </div>
+    <div class="hat-sahne">
+      <div class="hat3d" id="hat3d" data-kok="../img/hat/" role="group" aria-label="Ligne d’extrusion de caoutchouc, vue 3D. Faites glisser pour la tourner, touchez les machines.">
+        <div id="pinler"></div>
+      </div>
+    </div>
+    <aside class="kart" id="kart" aria-live="polite">
+      <div class="no" id="k-no"></div>
+      <h3 id="k-ad"></h3>
+      <p id="k-metin"></p>
+      <a class="dugme" id="k-link" href="#">Demander un devis</a>
+      <div class="gezin"><button type="button" id="onceki" aria-label="Machine précédente">‹</button><button type="button" id="kapat">Toute la ligne</button><button type="button" id="sonraki" aria-label="Machine suivante">›</button></div>
+    </aside>
+  </div>
+  <script type="application/json" id="hat-veri">{"yazi": {"gez": "Parcourir la ligne", "dur": "Arrêter la visite", "ipucu": "Faites glisser pour tourner", "incele": "voir de près"}, "makineler": [{"id": "ekstruder", "ad": "Extrudeuse caoutchouc", "metin": "Le début de la ligne. Vis, fourreau, réducteur et entraînement sont choisis selon votre produit et la capacité voulue ; la température du fourreau est réglée zone par zone.", "link": "#contact"}, {"id": "kafa", "ad": "Tête d’équerre et tête droite", "metin": "Donne au mélange la forme de votre profilé. Tête d’équerre pour les tuyaux et câbles, tête droite pour les profilés.", "link": "#contact"}, {"id": "firin", "ad": "Four de vulcanisation", "metin": "Vulcanise le profilé en continu sur la ligne. La longueur du four et les zones de chauffe sont étudiées selon votre vitesse de ligne ; les capots s’ouvrent facilement pour l’entretien.", "link": "#contact"}, {"id": "sogutma", "ad": "Bac de refroidissement", "metin": "Refroidit à l’eau le produit à la sortie du four. Livré avec bac en inox, pompe et circuit de circulation ; également vendu séparément.", "link": "#contact"}, {"id": "kesme", "ad": "Machine de coupe automatique", "metin": "Coupe le profilé refroidi à la longueur réglée. La longueur et la quantité se saisissent sur le pupitre de commande.", "link": "#contact"}]}</script>
+  <script src="../js/hat-seq.js" defer></script>
 </section>
 
 <section class="bolum bolum--kagit" id="equipements" aria-labelledby="mak-h">

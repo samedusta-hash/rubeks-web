@@ -29,6 +29,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/hat3d.css">
 <style>:root{--font:'IBM Plex Sans Arabic', system-ui, sans-serif}</style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -158,6 +159,40 @@
     <p class="katalog-link"><a href="../katalog/Rubeks-Katalog-AR.pdf" download>تحميل الكتالوج (PDF)</a></p>
    </div>
   </div>
+</section>
+
+<section class="hat-bant" aria-labelledby="hat-baslik">
+  <div class="hat-izgara">
+    <div class="hat-baslik">
+      <p class="hat-ust">خط كامل من مُصنّع واحد</p>
+      <h2 id="hat-baslik">خط بثق المطاط والسيليكون</h2>
+      <p class="hat-giris">نصنع كل ماكينات الخط بأنفسنا. اسحب لتدوير الخط، والمس أي ماكينة لرؤيتها عن قرب.</p>
+    </div>
+    <div class="hat-detay">
+      <ol class="hat-liste">
+        <li><button type="button" data-makine="0"><i>1</i>طارد المطاط</button></li>
+        <li><button type="button" data-makine="1"><i>2</i>رأس T والرأس المستقيم</button></li>
+        <li><button type="button" data-makine="2"><i>3</i>فرن المعالجة</button></li>
+        <li><button type="button" data-makine="3"><i>4</i>حوض التبريد</button></li>
+        <li><button type="button" data-makine="4"><i>5</i>ماكينة القطع الأوتوماتيكية</button></li>
+      </ol>
+      <button type="button" class="hat-tur" id="tur">جولة في الخط</button>
+    </div>
+    <div class="hat-sahne">
+      <div class="hat3d" id="hat3d" data-kok="../img/hat/" role="group" aria-label="خط بثق المطاط، عرض ثلاثي الأبعاد. اسحب للتدوير والمس الماكينات.">
+        <div id="pinler"></div>
+      </div>
+    </div>
+    <aside class="kart" id="kart" aria-live="polite">
+      <div class="no" id="k-no"></div>
+      <h3 id="k-ad"></h3>
+      <p id="k-metin"></p>
+      <a class="dugme" id="k-link" href="#">اطلب عرض سعر</a>
+      <div class="gezin"><button type="button" id="onceki" aria-label="الماكينة السابقة">‹</button><button type="button" id="kapat">الخط كاملًا</button><button type="button" id="sonraki" aria-label="الماكينة التالية">›</button></div>
+    </aside>
+  </div>
+  <script type="application/json" id="hat-veri">{"yazi": {"gez": "جولة في الخط", "dur": "إيقاف الجولة", "ipucu": "اسحب للتدوير", "incele": "عرض عن قرب"}, "makineler": [{"id": "ekstruder", "ad": "طارد المطاط", "metin": "بداية الخط. يتم اختيار اللولب والأسطوانة وعلبة التروس والمحرك حسب منتجكم والطاقة المطلوبة، ويتم التحكم في حرارة الأسطوانة منطقة بمنطقة.", "link": "#ittisal"}, {"id": "kafa", "ad": "رأس T والرأس المستقيم", "metin": "يعطي الخليط شكل المقطع المطلوب. نصنع رأس T للخراطيم والكابلات، والرأس المستقيم للمقاطع.", "link": "#ittisal"}, {"id": "firin", "ad": "فرن المعالجة", "metin": "يعالج المقطع بشكل مستمر على الخط. يُصمم طول الفرن ومناطق التسخين حسب سرعة خطكم، وتُفتح الأغطية بسهولة للصيانة.", "link": "#ittisal"}, {"id": "sogutma", "ad": "حوض التبريد", "metin": "يبرّد المنتج بالماء بعد خروجه من الفرن. يأتي بحوض من الفولاذ المقاوم للصدأ ومضخة ونظام تدوير للمياه، ويُباع أيضًا بشكل منفصل.", "link": "#ittisal"}, {"id": "kesme", "ad": "ماكينة القطع الأوتوماتيكية", "metin": "تقطع المقطع بعد تبريده بالطول الذي تحددونه. يُدخل الطول والعدد من لوحة التحكم.", "link": "#ittisal"}]}</script>
+  <script src="../js/hat-seq.js" defer></script>
 </section>
 
 <section class="bolum bolum--kagit" id="almuadat" aria-labelledby="mak-h">
