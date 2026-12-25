@@ -10,6 +10,13 @@
     });
   }
 
+  // Ana sayfa: menü açılışta sahneye karışır, kaydırınca açık renkli şerit olur
+  var kok = document.documentElement;
+  if (kok.classList.contains('acilis')) {
+    var kay = function () { kok.classList.toggle('kaydi', window.scrollY > 40); };
+    window.addEventListener('scroll', kay, { passive: true }); kay();
+  }
+
   // Alt bilgideki yıl
   document.querySelectorAll('[data-yil]').forEach(function (el) {
     el.textContent = new Date().getFullYear();

@@ -88,7 +88,7 @@ async function getir(i) {
   const malz = (k, f) => k?.traverse(o => { if (o.isMesh) o.material = f(o.material); });
   const profil = kap('profil', 0, 0, 0);
   if (profil) { const t = q.akis = cizgi.clone(); t.repeat.set(1 / .16, 1 / .5); t.needsUpdate = true; malz(profil, m => { const y = m.clone(); y.map = t; y.color.set(0xffffff); return malzeme(y, lm); }); }
-  if (id === 'ekstruder') { q.vida = kap('vida', 0, 0, 1.13); q.vida.visible = false; const kv = kap('kovan', 0, 0, 0); q.kovan = [];
+  if (id === 'ekstruder') { q.vida = kap('vida', 0, 0, 1.13); q.vida.visible = false; const kv = kap('kovan', 0, 0, 0); q.kovan = []; q.fan = [0, 1, 2, 3].map(i => kap('fan' + i, 1.86 + .34 * i, 0, .317));
     malz(kv, m => { let y = q.kovan.find(k => k.asil === m); if (!y) { y = malzeme(m.clone(), lm); y.asil = m; y.transparent = true; q.kovan.push(y); } return y; }); }
   if (id === 'firin') { q.kapak = [0, 1, 2, 3].map(i => kap('kapak' + i, 0, .45, 1.0)); q.ic = { value: 0 }; const y = new Map(); q.kapak.forEach(c => malz(c, m => { if (!y.has(m)) y.set(m, malzeme(Object.assign(m.clone(), { color: m.name === 'beyaz' ? m.color.clone().multiplyScalar(1 / .84) : m.color.clone() }), lm, q.ic)); return y.get(m); })); }
   if (id === 'kesme') { q.bicak = kap('bicak', .16, 0, 1.17); const pm = new THREE.MeshStandardMaterial({ color: 0x232326, roughness: .6, transparent: true }); q.parca = [0, 1].map(() => { const o = new THREE.Mesh(new THREE.CylinderGeometry(.024, .024, .16, 28).rotateZ(PI / 2), pm.clone()); o.visible = false; g.scene.add(o); return o; }); q.iz = new THREE.HemisphereLight(0xffffff, 0x223040, 1.2); q.w.add(q.iz); }
@@ -115,7 +115,7 @@ const YON = { kafa: 1, firin: -1, havuz: -1, kesme: 1 };
 function calistir(q, k, dt) {
   q.t += dt * k; const t = q.t;
   if (q.akis) q.akis.offset.y -= dt * k * .55 * (YON[q.id] || 1);
-  if (q.vida) { q.vida.visible = k > .01; q.vida.rotation.x -= dt * k * 2.6; for (const m of q.kovan) { m.opacity = 1 - .86 * k; m.depthWrite = k < .02; } }
+  if (q.vida) { q.vida.visible = k > .01; q.vida.rotation.x -= dt * k * 2.6; q.fan.forEach(f => { if (f) f.rotation.z -= dt * k * 9; }); for (const m of q.kovan) { m.opacity = 1 - .86 * k; m.depthWrite = k < .02; } }
   if (q.kapak) { q.kapak.forEach((c, i) => { c.rotation.x = -1.12 * yum(kis(k * 1.9 - i * .3, 0, 1)); }); q.ic.value = .42 * k; q.ust = .62 * k; q.kor.color.setRGB(.05 + .95 * k, .012 + .20 * k, .006 + .015 * k); }
   if (q.fis) { q.fis.opacity = .75 * k; q.damla.offset.y += dt * k * 1.7; dalga.offset.set(t * .05, t * .035); }
   if (q.bicak) { q.bicak.rotation.z -= dt * k * 11; q.parca.forEach((o, i) => { const f = (t * .62 + i * .5) % 1; o.visible = k > .5; const u = kis(f / .5, 0, 1), d = kis((f - .5) / .42, 0, 1); o.position.set(-.33 - .22 * u - .10 * d, 1.20 - 1.05 * d * d, 0); o.rotation.z = d * .9; o.material.opacity = f < .5 ? 1 : 1 - yum(kis((d - .72) / .28, 0, 1)); }); }

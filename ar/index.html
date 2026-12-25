@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" class="acilis">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -29,7 +29,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="../css/style.css">
-<link rel="stylesheet" href="../css/vitrin.css">
+<link rel="stylesheet" href="../css/vitrin.css?v=2">
+<link rel="preload" href="../img/vitrin/ekstruder.json" as="fetch" crossorigin>
+<link rel="preload" href="../img/vitrin/ekstruder.webp" as="image" crossorigin>
 <style>:root{--font:'IBM Plex Sans Arabic', system-ui, sans-serif}</style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -142,30 +144,12 @@
   </div>
 </header>
 <main id="icerik">
-<section class="hero hero--kapak">
-  <picture class="hero-arka">
-    <source type="image/webp" srcset="../img/kapak-960.webp 960w, ../img/kapak-1600.webp 1600w" sizes="100vw">
-    <img src="../img/kapak-1600.jpg" srcset="../img/kapak-960.jpg 960w, ../img/kapak-1600.jpg 1600w" sizes="100vw" alt="خط بثق المطاط من Rubeks" width="1600" height="1295" fetchpriority="high">
-  </picture>
-  <div class="kap hero-izgara">
-   <div class="hero-metin">
-    <img class="hero-logo" src="../img/logo.png" alt="Rubeks Makina" width="737" height="91">
-    <h1>خطوط بثق المطاط والسيليكون</h1>
-    <p class="giris">بخبرة 30 عامًا، نصمم المعدات ونصنعها في ورشتنا في بورصة ونركّبها في مصنعكم: الطارد ورأس البثق وفرن المعالجة وماكينة القطع، كلها من مصنّع واحد.</p>
-    <div class="hero-eylem">
-      <a class="dugme" href="#ittisal">اطلب عرض سعر</a>
-      <a class="dugme dugme--cizgi" href="#almuadat">تصفح المعدات</a>
-    </div>
-    <p class="katalog-link"><a href="../katalog/Rubeks-Katalog-AR.pdf" download>تحميل الكتالوج (PDF)</a></p>
-   </div>
-  </div>
-</section>
 
-<section class="vt" id="vitrin" data-kok="../img/vitrin/" aria-labelledby="vt-baslik">
+<section class="vt vt--acilis" id="vitrin" data-kok="../img/vitrin/" aria-labelledby="vt-baslik">
   <div class="vt-ic">
     <div class="vt-sahne yuk"><canvas tabindex="0" role="img" aria-label="عرض ثلاثي الأبعاد للماكينة المختارة. أدرها بمفاتيح الأسهم أو بالسحب."></canvas></div>
     <div class="vt-ust">
-      <h2 id="vt-baslik">شاهد ماكينات خطكم عن قرب</h2>
+      <h1 id="vt-baslik">خطوط بثق المطاط والسيليكون</h1>
       <div class="vt-bilgi" aria-live="polite"><p class="vt-no">1 / 5</p><h3 class="vt-ad">طارد المطاط</h3><p class="vt-metin">بداية الخط. يتم اختيار اللولب والأسطوانة وعلبة التروس والمحرك حسب منتجكم والطاقة المطلوبة، ويتم التحكم في حرارة الأسطوانة منطقة بمنطقة.</p></div>
       <div class="vt-dugmeler"><a class="vt-link" href="#ittisal">اطلب عرض سعر</a><button type="button" class="vt-cal" aria-pressed="false"><i aria-hidden="true"></i><b><span>تشغيل</span><span>إيقاف</span></b></button></div>
     </div>
@@ -174,7 +158,10 @@
   </div>
   <script type="application/json" class="vt-veri">{"makineler": [{"id": "ekstruder", "ad": "طارد المطاط", "metin": "بداية الخط. يتم اختيار اللولب والأسطوانة وعلبة التروس والمحرك حسب منتجكم والطاقة المطلوبة، ويتم التحكم في حرارة الأسطوانة منطقة بمنطقة.", "link": "#ittisal"}, {"id": "kafa", "ad": "رأس T والرأس المستقيم", "metin": "يعطي الخليط شكل المقطع المطلوب. نصنع رأس T للخراطيم والكابلات، والرأس المستقيم للمقاطع.", "link": "#ittisal"}, {"id": "firin", "ad": "فرن المعالجة", "metin": "يعالج المقطع بشكل مستمر على الخط. يُصمم طول الفرن ومناطق التسخين حسب سرعة خطكم، وتُفتح الأغطية بسهولة للصيانة.", "link": "#ittisal"}, {"id": "havuz", "ad": "حوض التبريد", "metin": "يبرّد المنتج بالماء بعد خروجه من الفرن. يأتي بحوض من الفولاذ المقاوم للصدأ ومضخة ونظام تدوير للمياه، ويُباع أيضًا بشكل منفصل.", "link": "#ittisal"}, {"id": "kesme", "ad": "ماكينة القطع الأوتوماتيكية", "metin": "تقطع المقطع بعد تبريده بالطول الذي تحددونه. يُدخل الطول والعدد من لوحة التحكم.", "link": "#ittisal"}]}</script>
   <script type="importmap">{"imports":{"three":"./../js/vitrin/three/three.module.min.js"}}</script>
-  <script type="module" src="../js/vitrin/vitrin.js"></script>
+  <script type="module" src="../js/vitrin/vitrin.js?v=2"></script>
+</section>
+<section class="tanitim">
+  <div class="kap"><p>بخبرة 30 عامًا، نصمم المعدات ونصنعها في ورشتنا في بورصة ونركّبها في مصنعكم: الطارد ورأس البثق وفرن المعالجة وماكينة القطع، كلها من مصنّع واحد.</p><div><a class="dugme" href="#ittisal">اطلب عرض سعر</a><p class="katalog-link"><a href="../katalog/Rubeks-Katalog-AR.pdf" download>تحميل الكتالوج (PDF)</a></p></div></div>
 </section>
 
 <section class="bolum bolum--kagit" id="almuadat" aria-labelledby="mak-h">
@@ -245,7 +232,11 @@
   </div>
 </section>
 
-<section class="bolum" id="limadha" aria-labelledby="neden-h">
+<section class="bolum bolum--foto" id="limadha" aria-labelledby="neden-h">
+  <picture class="hero-arka">
+    <source type="image/webp" srcset="../img/kapak-960.webp 960w, ../img/kapak-1600.webp 1600w" sizes="100vw">
+    <img loading="lazy" src="../img/kapak-1600.jpg" srcset="../img/kapak-960.jpg 960w, ../img/kapak-1600.jpg 1600w" sizes="100vw" alt="خط بثق المطاط من Rubeks" width="1600" height="1295">
+  </picture>
   <div class="kap">
     <div class="bolum-bas">
       <h2 id="neden-h">لماذا Rubeks</h2>
@@ -339,6 +330,6 @@
   </div>
 </footer>
 <a class="wa" href="https://wa.me/905333182911" target="_blank" rel="noopener" aria-label="راسلنا عبر واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
-<script src="../js/main.js" defer></script>
+<script src="../js/main.js?v=2" defer></script>
 </body>
 </html>

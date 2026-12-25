@@ -65,3 +65,45 @@
   [dir="rtl"] .vt::before { transform: scaleX(-1); }
   [dir="rtl"] .vt-sahne::after, [dir="rtl"] .vt-ipucu, [dir="rtl"] .vt-yedek { left: 36%; }
 }
+
+/* ---------- Vitrin açılış ekranı olarak ---------- */
+.vt--acilis .vt-ic { height: clamp(540px, calc(100svh - 73px), 920px); }
+@media (min-width: 901px) { .vt--acilis .vt-serit { inset-inline-end: 96px; } } /* WhatsApp düğmesine yer */
+.vt--acilis h1 { color: #b9c6d6; font-size: 17px; font-weight: 600; line-height: 1.35; font-variation-settings: "wdth" 104; margin: 0 0 clamp(20px, 6vh, 72px); }
+.tanitim { background: var(--kagit); border-bottom: 1px solid var(--cizgi); padding: clamp(28px, 4vw, 48px) 0; }
+.tanitim .kap { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px clamp(32px, 6vw, 88px); }
+.tanitim p { margin: 0; max-width: 68ch; } .tanitim .kap > div { display: grid; gap: 12px; justify-items: center; }
+@media (max-width: 900px) {
+  .vt--acilis .vt-ic { height: auto; padding-top: 24px; }
+  .vt--acilis h1 { order: 0; font-size: 16px; margin: 0 var(--kenar) 4px; }
+  .tanitim .kap { grid-template-columns: 1fr; } .tanitim .kap > div { justify-items: start; }
+}
+
+/* Menü sahneye karışır, tek beyaz logo menüde; kaydırınca açık renkli şerit döner */
+.acilis .ust { transition: background .3s, border-color .3s; }
+.acilis .vt--acilis { margin-top: -73px; }
+.acilis .vt--acilis .vt-ic { padding-top: 73px; }
+@media (min-width: 901px) {
+  .acilis .vt--acilis .vt-ic { height: clamp(613px, 100svh, 993px); padding-top: 0; }
+  .acilis .vt--acilis .vt-sahne { top: 73px; }
+  .acilis .vt--acilis .vt-ust { top: calc(73px + clamp(28px, 6vh, 64px)); }
+  .acilis .ust .kap { max-width: 1600px; }
+}
+.acilis:not(.kaydi) .ust { background: transparent; border-color: rgba(255, 255, 255, .14); backdrop-filter: none; }
+.acilis:not(.kaydi) .ust-logo img { height: 36px; filter: invert(1); }
+.acilis:not(.kaydi) .menu-ac span { background: #fff; }
+@media (min-width: 861px) {
+  .acilis:not(.kaydi) .menu a { color: #fff; }
+  .acilis:not(.kaydi) .menu .dugme { background: var(--sinyal); border-color: var(--sinyal); color: #000; }
+}
+@media (max-width: 860px) { .acilis:not(.kaydi) .ust-logo img { height: 30px; } }
+@media (min-width: 861px) { .acilis:not(.kaydi) .diller a[aria-current] { border-color: #fff !important; } }
+@media (max-width: 900px) { .acilis .vt--acilis .vt-ic { padding-top: 92px; } }
+
+/* Atölye fotoğrafı, açık tülle arka planda */
+.bolum--foto { position: relative; isolation: isolate; }
+.bolum--foto .hero-arka img { object-position: center 58%; }
+.bolum--foto::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(232, 239, 246, .84); }
+.bolum--foto p { color: #2b3239; }
+/* Alçak ekranda uzun makine adları şeride değmesin */
+@media (min-width: 901px) and (max-height: 720px) { .vt--acilis h1 { margin-bottom: 14px; } .vt-ad { font-size: 28px; } .vt-metin { font-size: 15.5px; margin-bottom: 16px; } }
